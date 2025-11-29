@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact - Ibrahim Njeh</title>
+    <link rel="stylesheet" href="../css/bootstrap.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/contact.css"> 
+</head>
+<body>
+
+    <div class="header-banner text-center py-4">
+        <h1 class="header-title">Portfolio de Ibrahim Njeh </h1>
+    </div>
+
+    <nav class="navbar navbar-expand-lg primary-bg">
+        <div class="container justify-content-center">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="../index.html">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="parcours.html">Parcours</a></li>
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="competences.html">Compétences</a></li>
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="experiences.html">Expériences</a></li>
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="matieres.html">Matières</a></li>
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="passions.html">Passions</a></li>
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="quizz.html">Quizz</a></li>
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="temoignage.html">Témoignage</a></li>
+
+                </ul>
+        </div>
+    </nav>
+    <div class="main-content container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                
+                <header class="text-center mb-4">
+                    <h2 class="display-5 text-primary">Prenez Contact</h2>
+                    <p class="lead text-muted">Intéressé par mon profil ou un projet ? Laissez-moi un message !</p>
+                </header>
+
+                <div class="p-4 shadow-sm bg-white rounded">
+                    <form action="VOTRE_ENDPOINT_DE_FORMULAIRE" method="POST" id="contactForm"> 
+                        
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nom et Prénom :</label>
+                            <input type="text" id="name" name="name" class="form-control" required placeholder="Votre nom et prénom">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Adresse Email :</label>
+                            <input type="email" id="email" name="_replyto" class="form-control" required placeholder="exemple@domaine.com">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="subject" class="form-label">Sujet :</label>
+                            <input type="text" id="subject" name="subject" class="form-control" required placeholder="Sujet de votre message">
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="message" class="form-label">Message :</label>
+                            <textarea id="message" name="message" rows="6" class="form-control" required placeholder="Écrivez votre message ici..."></textarea>
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" id="submitButton" class="btn btn-primary">Envoyer le message</button>
+                        </div>
+
+                        </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="page-footer text-center py-3 mt-5">
+        <p>© 2025 - Mon Site Personnel</p>
+    </footer>
+    
+    </body>
+</html>

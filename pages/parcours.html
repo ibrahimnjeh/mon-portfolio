@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mon Parcours</title>
+    <link rel="stylesheet" href="../css/bootstrap.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/parcours.css">
+    </head>
+<body>
+
+    <div class="header-banner text-center py-4">
+        <h1 class="header-title">Portfolio de Ibrahim Njeh </h1>
+    </div>
+
+    <nav class="navbar navbar-expand-lg primary-bg">
+        <div class="container justify-content-center">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="../index.html">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="parcours.html">Parcours</a></li>
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="competences.html">Compétences</a></li>
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="experiences.html">Expériences</a></li>
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="matieres.html">Matières</a></li>
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="passions.html">Passions</a></li>
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="quizz.html">Quizz</a></li>
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link text-white mx-3" href="temoignage.html">Témoignage</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content container my-5">
+        
+        <h1 class="text-center mb-5">Mon Parcours Académique</h1>
+
+        <div class="academic-container">
+            <h2 class="section-title">ÉDUCATION</h2>
+            
+            <div class="card-accent-primary">
+                <h3>Licence Fondamentale en Électronique de Télécommunication</h3>
+                
+                <table class="diploma-table">
+                    <tr>
+                        <td>**Établissement**</td>
+                        <td>École Nationale d'Électronique et de Télécommunications de Sfax (ENET'COM)</td>
+                    </tr>
+                    <tr>
+                        <td>**Période**</td>
+                        <td>2016 - 2019</td>
+                    </tr>
+                </table>
+                
+                <div class="diploma-image mt-3">
+                    <img src="../images/licence.png" alt="Certificat d'obtention de la Licence" title="Cliquez pour agrandir" onclick="openModal(this.src)">
+                    <p class="text-center">Certificat d'obtention de la Licence</p>
+                </div>
+            </div>
+
+            <div class="card-accent-primary">
+                <h3>Cycle d'études secondaires (Baccalauréat)</h3>
+                
+                <table class="diploma-table">
+                    <tr>
+                        <td>**Établissement**</td>
+                        <td>Lycée Sadok Feki Sfax Mathématiques</td>
+                    </tr>
+                    <tr>
+                        <td>**Période**</td>
+                        <td>2011 - 2015</td>
+                    </tr>
+                </table>
+
+                <div class="diploma-image mt-3">
+                    <img src="../images/bac.png" alt="Certificat du Cycle Secondaire" title="Cliquez pour agrandir" onclick="openModal(this.src)">
+                    <p class="text-center">Certificat du Cycle Secondaire</p>
+                </div>
+            </div>
+            
+        </div>
+        
+    </main>
+
+    <div id="imageModal" class="modal">
+        <span class="close-btn">&times;</span>
+        <img class="modal-content" id="imgFull">
+    </div>
+
+    <footer class="page-footer">
+        <p>© 2025 - Mon Site Personnel</p>
+    </footer>
+
+    <script src="../js/parcours.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+/* Fichier: quizz.css (Nettoyé) */
+
+/* ------------------------------------------------------------------- */
+/* Titre et description */
+/* ------------------------------------------------------------------- */
+
+.display-5 {
+    /* Maintien du style pour le titre principal */
+    font-weight: 700;
+}
+
+/* ------------------------------------------------------------------- */
+/* Conteneur du formulaire */
+/* ------------------------------------------------------------------- */
+
+#quizForm {
+    /* Style général du conteneur du quiz */
+    border: 1px solid #dee2e6;
+}
+
+/* ------------------------------------------------------------------- */
+/* Questions (utilisé par JS pour le feedback) */
+/* ------------------------------------------------------------------- */
+
+.quiz-question {
+    /* Espacement et alignement des questions */
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e9ecef;
+}

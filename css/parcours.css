@@ -1,0 +1,104 @@
+
+.section-title {
+    color: #343A40; 
+    font-size: 2em;
+    font-weight: 600; 
+    border-bottom: 3px solid #007BFF;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+.diploma-section h3 {
+    color: #0056b3;
+    margin-top: 0;
+    font-size: 1.4em;
+    border-bottom: 1px dashed #ced4da;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+.diploma-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    color: #343A40;
+}
+.diploma-table td {
+    padding: 10px 0;
+    border-bottom: 1px solid #e9ecef;
+    font-size: 1em;
+}
+.diploma-table tr:last-child td {
+    border-bottom: none;
+}
+.diploma-table td:first-child {
+    font-weight: 600;
+    width: 30%;
+    color: #6C757D;
+}
+.diploma-image img {
+    max-width: 250px;
+    height: auto;
+    border: 3px solid #007BFF;
+    border-radius: 4px;
+    display: block;
+    margin: 15px auto 5px auto;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+.diploma-image img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 15px rgba(0, 123, 255, 0.5);
+}
+.diploma-image p {
+    font-style: italic;
+    margin-top: 5px;
+    font-size: 0.85em;
+    color: #6C757D;
+}
+
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    padding-top: 60px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.9);
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 90%;
+    max-width: 900px;
+    animation-name: zoom;
+    animation-duration: 0.6s;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #bbb;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+@keyframes zoom {
+    from {transform:scale(0)}
+    to {transform:scale(1)}
+}

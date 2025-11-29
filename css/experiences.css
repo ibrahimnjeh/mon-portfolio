@@ -1,0 +1,63 @@
+
+.experience-card {
+    border-radius: 8px; 
+    margin-bottom: 20px;
+    padding: 0; 
+}
+
+.experience-title {
+    cursor: default; 
+    font-size: 1.25em; 
+    display: block; 
+    margin-bottom: 0;
+    padding: 15px 25px; 
+    border-bottom: 1px solid #E9ECEF;
+}
+
+.experience-content {
+    padding: 15px 25px; 
+}
+
+
+.details {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: space-between;
+    gap: 10px; 
+    margin-bottom: 15px;
+    font-size: 0.9em;
+    color: #6C757D; 
+    padding-bottom: 10px;
+    border-bottom: 1px dashed #DEE2E6;
+}
+
+.details strong {
+    font-weight: 600;
+}
+
+h4 {
+    color: #343A40;
+    font-size: 1.15em;
+    font-weight: 600;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.objective-list {
+    list-style-type: disc; 
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.objective-list li {
+    margin-bottom: 5px;
+    line-height: 1.4;
+    color: #495057; 
+}
+
+.experience-content p {
+    font-style: italic;
+    padding-top: 10px;
+    border-top: 1px solid #E9ECEF;
+    margin-top: 15px;
+}

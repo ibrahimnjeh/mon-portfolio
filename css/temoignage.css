@@ -1,0 +1,36 @@
+
+.testimonial-card {
+    /* Animation au survol pour donner un effet moderne */
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border: 1px solid #F8F9FA; 
+    height: 100%; 
+}
+
+/* Effet de lévitation au survol */
+.testimonial-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15) !important; 
+}
+
+/* Style de la citation (le texte du témoignage) */
+.blockquote p {
+    color: #343A40; 
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.blockquote-footer {
+    color: #6C757D; 
+    font-size: 0.95rem;
+    font-style: normal;
+}
+
+.blockquote-footer cite {
+    color: #0056b3; 
+    font-weight: 600;
+}
+
+.blockquote i {
+    color: #007BFF; 
+}
+

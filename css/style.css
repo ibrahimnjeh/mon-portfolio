@@ -1,0 +1,77 @@
+
+body {
+    background-color: #FFFFFF;
+    color: #343A40;
+    font-family: "Poppins", sans-serif;
+    line-height: 1.7;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1, h2, h3 , h4 {
+    color: #007BFF; 
+    font-weight: 700;
+}
+
+
+.academic-container { 
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); 
+}
+
+.card-accent-primary {
+    background-color: #F8F9FA;
+    color: #343A40;
+    border-left: 5px solid #007BFF;
+    padding: 25px; 
+    margin-bottom: 25px; 
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); 
+    transition: all 0.3s ease;
+}
+
+.primary-bg {
+    background-color: #007BFF;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+.page-footer {
+    background-color: #0056b3; /* Couleur Secondaire/Darker Blue */
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: auto;
+}
+.page-footer p {
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 0;
+} 
+
+.navbar-nav .nav-link {
+    color: #FFFFFF !important;
+    font-weight: 500;
+    padding: 0.75rem 1rem;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #FFFFFF !important;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.navbar-nav .nav-item.active .nav-link {
+    color: #FFFFFF !important;
+    font-weight: 700;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+@media (max-width: 992px) {
+    .academic-container {
+        margin: 20px 15px;
+        max-width: 100%;
+    }
+}

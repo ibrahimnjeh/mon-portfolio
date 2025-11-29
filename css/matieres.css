@@ -1,0 +1,128 @@
+.main-content-area{
+ max-width: 1000px;
+ margin: 40px auto; padding: 0 15px;
+}
+
+.page-header {
+ text-align: center;
+ margin-bottom: 50px;
+}
+
+.page-title {
+ font-size: 2.2rem;
+ border-bottom: 3px solid #007bff; 
+ display: inline-block;
+ padding-bottom: 8px;
+margin-bottom: 10px;
+}
+
+.page-subtitle {
+color: #6c757d; 
+}
+
+.section-separator {
+border: 0;
+ border-top: 1px solid #ddd;
+ margin: 40px 0;
+}
+
+.section-title {
+ font-size: 1.8rem;
+ color: #333;
+ font-weight: 700;
+ border-bottom: 2px solid #ccc;
+ padding-bottom: 8px;
+ margin-bottom: 25px;
+}
+
+.domain-title {
+ font-size: 1.4rem;
+font-weight: 600;
+ margin-top: 30px;
+padding: 10px 0;
+ border-bottom: 1px dashed #ccc;
+ margin-bottom: 15px;
+}
+
+
+.domain-primary { color: #007bff; }
+.domain-success { color: #198754; }
+.domain-danger { color: #dc3545; }
+.domain-info { color: #0dcaf0; }
+.domain-warning { color: #ffc107; }
+
+
+.project-list {
+ display: flex;
+ gap: 20px; 
+ flex-wrap: wrap; 
+}
+
+.project-card {
+ flex: 1 1 300px; 
+ background-color: white;
+ border-radius: 6px;
+ padding: 20px;
+ box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+ border-left: 5px solid transparent; 
+transition: transform 0.2s ease;
+}
+
+.project-card:hover {
+ transform: translateY(-3px);
+ box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+font-size: 1.2rem;
+margin-bottom: 10px;
+}
+
+
+.card-voip { border-left-color: #198754; } 
+.card-cloud, .card-iot { border-left-color: #0dcaf0; } 
+.card-security { border-left-color: #dc3545; } 
+
+
+.tag {
+display: inline-block;
+ padding: 4px 8px;
+ margin-right: 5px;
+ margin-top: 10px;
+ font-size: 0.8rem;
+ font-weight: 600;
+ border-radius: 4px;
+}
+
+.tag-info { background-color: #cff4fc; } 
+.tag-success { background-color: #d1e7dd; } 
+.tag-warning { background-color: #fff3cd; } 
+.tag-danger { background-color: #f8d7da; } 
+
+
+
+.primary-bg {
+    background-color: #007bff !important; 
+}
+
+.matieres-table {
+width: 100%;
+border-collapse: collapse;
+ margin-bottom: 30px;
+}
+
+.matieres-table th, .matieres-table td {
+ padding: 10px;
+ text-align: left;
+ border: 1px solid #dee2e6;
+}
+
+.matieres-table th {
+ font-weight: 700;
+ color: #333; 
+}
+
+.header-primary th { background-color: #007bff; color: white; }
+.header-success th { background-color: #198754; color: white; }
+.header-info th { background-color: #0dcaf0; color: #333; }
+.header-warning th { background-color: #ffc107; color: #333; }

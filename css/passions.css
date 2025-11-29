@@ -1,0 +1,159 @@
+
+.academic-container { 
+    max-width: 1100px; 
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.intro-text {
+    color: #6C757D; 
+    text-align: center;
+    font-size: 1.1em;
+    margin-bottom: 40px;
+    border-bottom: 2px dashed #E9ECEF; 
+    padding-bottom: 20px;
+}
+
+.passion-section {
+    margin-bottom: 50px;
+}
+
+.passion-section h2 {
+    color: #343A40;
+    font-size: 1.8em;
+    border-left: 5px solid #007BFF; 
+    padding-left: 15px;
+    margin-bottom: 30px;
+}
+
+.divider {
+    height: 1px;
+    background-color: #CED4DA; 
+    margin: 50px auto;
+    width: 80%;
+}
+
+
+
+.passion-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.passion-card {
+    background-color: #F8F9FA;
+    border: 1px solid #DEE2E6; 
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.passion-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 123, 255, 0.15); 
+}
+
+.passion-photo {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.passion-card h3 {
+    color: #0056b3;
+    font-size: 1.3em;
+    padding: 15px 15px 5px;
+    margin-top: 0;
+}
+
+.passion-card p {
+    font-size: 0.95em;
+    color: #495057; 
+    padding: 0 15px 15px;
+}
+
+
+.quality-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px 20px;
+}
+
+.quality-item {
+    background-color: #E9F5FF; 
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #007BFF; 
+}
+
+.quality-title {
+    display: block;
+    font-weight: 700;
+    color: #004085; 
+    font-size: 1.2em;
+    margin-bottom: 5px;
+}
+
+.quality-item p {
+    color: #343A40;
+    font-size: 0.95em;
+    margin: 0;
+}
+
+
+.lightbox {
+    display: none; 
+    position: fixed;
+    z-index: 1050; 
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.9); 
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.lightbox-content {
+    margin: auto;
+    display: block;
+    width: 90%;
+    max-width: 700px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+    object-fit: contain;
+    max-height: 90vh;
+}
+
+#lightbox-caption {
+    margin-top: 20px;
+    text-align: center;
+    color: #FFFFFF; 
+    font-size: 1.2em;
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #FFFFFF; 
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #BBB;
+    text-decoration: none;
+    cursor: pointer;
+}
